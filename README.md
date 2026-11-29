@@ -45,6 +45,7 @@ True
 - **[knacks](https://github.com/RealAoss/knacks)**: Claude Agent Skills for reviewing, writing, data and Arabic text, some with tested helper scripts.
 - **[briefdesk](https://github.com/RealAoss/briefdesk)**: fill in a ready-made brief (house-guest guide, shift handover, pet-sitter note) and save or print it.
 - **[onelook](https://github.com/RealAoss/onelook)**: keeps accuracy numbers honest by recording the single run against a sealed test set.
+- **[quiethive](https://github.com/RealAoss/quiethive)**: a small multi-agent assistant that runs on your own computer, with what agents may read, write and fetch enforced in code.
 
 Smaller command-line helpers for Markdown, CSV, JSON, subtitles and timesheets are in the [repository list](https://github.com/RealAoss?tab=repositories).
 
