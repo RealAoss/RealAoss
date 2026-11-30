@@ -8,7 +8,7 @@ I build small, dependable open-source tools for Arabic and other non-Latin text,
 True
 ```
 
-[Try ismatch in your browser](https://realaoss.github.io/ismatch/demo/) · [Open pocketbench](https://realaoss.github.io/pocketbench/)
+**Try them in your browser, nothing to install:** [ismatch](https://realaoss.github.io/ismatch/demo/) · [wrongkeys](https://realaoss.github.io/wrongkeys/demo/) · [spelledout](https://realaoss.github.io/spelledout/demo/) · [pocketbench](https://realaoss.github.io/pocketbench/) · [all projects on one page](https://realaoss.github.io/)
 
 #### Names and languages
 
