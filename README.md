@@ -10,6 +10,8 @@ True
 
 **Try them in your browser, nothing to install:** [ismatch](https://realaoss.github.io/ismatch/demo/) · [wrongkeys](https://realaoss.github.io/wrongkeys/demo/) · [spelledout](https://realaoss.github.io/spelledout/demo/) · [blackbar](https://realaoss.github.io/blackbar/demo/) · [ghostglyph](https://realaoss.github.io/ghostglyph/demo/) · [pocketbench](https://realaoss.github.io/pocketbench/) · [all projects on one page](https://realaoss.github.io/)
 
+**Desktop apps for Windows and macOS, offline:** [kitbag](https://github.com/RealAoss/kitbag) (six text tools in one window) · [leafpress](https://github.com/RealAoss/leafpress) (PDF) · [baresnap](https://github.com/RealAoss/baresnap) (photo metadata) · [twinsweep](https://github.com/RealAoss/twinsweep) (duplicate files) · [qrmint](https://github.com/RealAoss/qrmint) (QR codes)
+
 #### Names and languages
 
 | Project | What it does |
